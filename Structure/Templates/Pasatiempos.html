@@ -1,0 +1,38 @@
+﻿<html lang="es">
+<head>
+    <title>Pasatiempos</title>
+    <link rel="stylesheet" href="../Styles/Pasatiempos.css" />
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+    <header>
+        <h1>Pasatiempos</h1>
+        <div class="header">
+            <a href="https://facebook.com" target="_blank" style="color: #1877f2"><i class="fab fa-facebook"></i> Facebook</a>
+            <a href="https://instagram.com"
+               target="_blank"
+               style="color: rgb(198, 87, 2)"><i class="fab fa-instagram"></i> Instagram</a>
+            <a href="https://youtube.com" target="_blank" style="color: red"><i class="fab fa-youtube"></i> Youtube</a>
+        </div>
+    </header>
+    <nav class="taskbar">
+        <a href="SobreMI.html">Sobre Mi</a>
+        <a href="Pasatiempos.html">Pasatiempos</a>
+        <a href="Youtubers.html">Youtubers</a>
+        <a href="Anime.html">Animes</a>
+        <a href="Contacto.html">Contacto</a>
+        <a href="Enlace.html">Enlaces</a>
+    </nav>
+
+    <div class="content">
+        {{#each pasatiempos}}
+        <form class="pasatiempos">
+            <img src="{{pasatiempoIMG}}"
+                 alt="" />
+            <h3 style="justify-content" fon>{{Descripcion}}</h3>
+        </form>
+        {{/each}}
+    </div>
+</body>
+</html>

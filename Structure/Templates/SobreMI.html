@@ -1,0 +1,65 @@
+﻿<html lang="es">
+<head>
+    <title>Sobre Mi</title>
+    <link href="../Styles/SobreMI.css" rel="stylesheet" />
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+    <header>
+        <h1>Sobre Mi</h1>
+        <div class="header">
+            <a href="https://facebook.com" target="_blank" style="color: #1877f2"><i class="fab fa-facebook"></i> Facebook</a>
+            <a href="https://instagram.com"
+               target="_blank"
+               style="color: rgb(198, 87, 2)"><i class="fab fa-instagram"></i> Instagram</a>
+            <a href="https://youtube.com" target="_blank" style="color: red"><i class="fab fa-youtube"></i> Youtube</a>
+        </div>
+    </header>
+    <nav class="taskbar">
+        <a href="SobreMI.html">Sobre Mi</a>
+        <a href="Pasatiempos.html">Pasatiempos</a>
+        <a href="Youtubers.html">Youtubers</a>
+        <a href="Anime.html">Animes</a>
+        <a href="Contacto.html">Contacto</a>
+        <a href="Enlace.html">Enlaces</a>
+    </nav>
+
+    <div class="content">
+        {{#each Sobremi}}
+        <h1> {{Nombre}} <span> {{Apellido}}</span></h1>
+        <h1> {{fecha_nacimiento}}</h1>
+        <div class="abuelos-maternos">
+            <form class="P-materno">
+                <img src="{{Abuelo_maternoIMG}}" alt="" />
+                <h1>{{Abuelo_materno}}</h1>
+            </form>
+            <form class="M-materna">
+                <img src="{{Abuela_maternaIMG}}" alt="" />
+                <h1>{{Abuela_materna}}</h1>
+            </form>
+        </div>
+        <div class="abuelos-paternos">
+            <form class="P-paterno">
+                <img src="{{Abuelo_paternoIMG}}" alt="" />
+                <h1> {{Abuelo_paterno}}</h1>
+            </form>
+            <form class="M-paterna">
+                <img src="{{Abuela_paternaIMG}}" alt="" />
+                <h1> {{Abuela_paterna}}</h1>
+            </form>
+        </div>
+        <div class="Padres">
+            <form class="papa">
+                <img src="{{PapaIMG}}" alt="" />
+                <h1>{{Papa}}</h1>
+            </form>
+            <form class="mama">
+                <img src="{{MamaIMG}}" alt="" />
+                <h1>{{Mama}}</h1>
+            </form>
+        </div>
+        {{/each}}
+    </div>
+</body>
+</html>

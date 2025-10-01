@@ -1,0 +1,124 @@
+﻿body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: row;
+    height: 100vh;
+    padding-top: 60px;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 60px;
+    background: #3e3e3f;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 0 20px;
+    z-index: 1000;
+}
+
+    header h1 {
+        margin: 0;
+        margin-right: auto;
+        font-family: "Press Start 2P", cursive;
+        font-size: 32px;
+        color: #fafafa;
+    }
+
+    header .header a {
+        color: white;
+        margin-left: 20px;
+        font-size: 18px;
+        text-decoration: none;
+        font-weight: bold;
+        transition: color 0.3s;
+    }
+
+        header .header a:hover {
+            color: #93c5fd;
+        }
+
+.taskbar {
+    width: 200px;
+    background-color: #1e3a8a;
+    display: flex;
+    flex-direction: column;
+    padding-top: 20px;
+    position: fixed;
+    top: 60px;
+    bottom: 0;
+}
+
+    .taskbar a {
+        color: white;
+        text-decoration: none;
+        padding: 15px;
+        text-align: center;
+        display: block;
+        font-weight: bold;
+        transition: background 0.3s;
+    }
+
+        .taskbar a:hover {
+            background-color: #2563eb;
+        }
+
+.content {
+    flex: 1;
+    margin-left: 200px;
+    padding: 20px;
+    background: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc(100vh - 60px);
+}
+
+.contacto {
+    display: flex;
+    flex-direction: column;
+    background: white;
+    padding: 50px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    width: 400px;
+}
+
+    .contacto label {
+        font-size: 18px;
+        margin-bottom: 5px;
+        font-weight: bold;
+    }
+
+    .contacto input,
+    .contacto textarea {
+        margin-bottom: 20px;
+        padding: 15px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        font-size: 16px;
+        width: 100%;
+    }
+
+    .contacto textarea {
+        resize: none;
+    }
+
+    .contacto input[type="submit"] {
+        background-color: #1e3a8a;
+        color: white;
+        font-weight: bold;
+        border: none;
+        cursor: pointer;
+        padding: 15px;
+        font-size: 16px;
+        transition: background 0.3s;
+    }
+
+        .contacto input[type="submit"]:hover {
+            background-color: #2563eb;
+        }
